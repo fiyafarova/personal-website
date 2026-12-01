@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
 # Build release/site.zip containing only the files that must be published
 # to the static host (InfinityFree): HTML pages, css/, js/, i18n/, assets/
-# (minus the original, uncropped portrait) and .htaccess.
+# and .htaccess.
 #
 # Excluded on purpose: .git, tools/, AGENTS.md, README.md, .gitignore,
-# assets/portrait-original.jpg, and the release/ output directory itself.
+# the release/ output directory itself, and anything gitignored under
+# assets/ (the uncropped portrait, oversized screenshot originals, etc.
+# - .gitignore is the single source of truth for those).
 #
 # Usage: tools/make_release.sh
 
@@ -39,8 +41,15 @@ cp -R js "$STAGING_DIR"/
 cp -R i18n "$STAGING_DIR"/
 cp -R assets "$STAGING_DIR"/
 
-# The uncropped original portrait must never be published
-rm -f "$STAGING_DIR/assets/portrait-original.jpg"
+# Remove anything gitignored (e.g. assets/portrait-original.jpg and any
+# oversized original screenshots kept on disk for editing but never
+# meant to be published) - .gitignore is the single source of truth.
+while IFS= read -r -d '' f; do
+  rel="${f#"$STAGING_DIR"/}"
+  if git -C "$REPO_ROOT" check-ignore -q -- "$rel"; then
+    rm -f "$f"
+  fi
+done < <(find "$STAGING_DIR" -type f -print0)
 
 # Drop macOS Finder metadata files if any slipped into assets/
 find "$STAGING_DIR" -name ".DS_Store" -delete
