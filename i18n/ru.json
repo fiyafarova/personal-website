@@ -1,0 +1,101 @@
+{
+  "site": {
+    "name": "Sofiya Safarova",
+    "skip_link": "Skip to main content"
+  },
+  "meta": {
+    "home_title": "Sofiya Safarova — Home",
+    "home_description": "Personal website of Sofiya Safarova, an Information Systems student at KBTU and aspiring Android developer.",
+    "education_title": "Sofiya Safarova — Education",
+    "education_description": "Education background of Sofiya Safarova at Kazakh-British Technical University (KBTU), Information Systems major.",
+    "projects_title": "Sofiya Safarova — Projects",
+    "projects_description": "TripList, an Android app by Sofiya Safarova for exploring countries and saving favorites.",
+    "about_title": "Sofiya Safarova — About",
+    "about_description": "Achievements, interests and future plans of Sofiya Safarova.",
+    "contact_title": "Sofiya Safarova — Contact",
+    "contact_description": "Contact details for Sofiya Safarova: email and Telegram, plus the privacy statement for this website."
+  },
+  "nav": {
+    "home": "Home",
+    "education": "Education",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "menu_toggle": "Menu",
+    "lang_label": "Language",
+    "lang_en": "English",
+    "lang_ru": "Русский",
+    "lang_kk": "Қазақша",
+    "lang_es": "Español"
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "email": "Email",
+    "telegram": "Telegram"
+  },
+  "home": {
+    "greeting": "Hi, I’m Sofiya Safarova",
+    "role": "Information Systems student at KBTU and aspiring Android developer",
+    "intro": "I’m from Almaty, Kazakhstan. I completed an Android development course and built my first real app. I’m looking for opportunities to grow as a Junior Android developer.",
+    "photo_alt": "Portrait of Sofiya Safarova",
+    "btn_projects": "See projects",
+    "btn_contact": "Contact me",
+    "card_education_title": "Education",
+    "card_education_text": "Information Systems student at Kazakh-British Technical University (KBTU).",
+    "card_projects_title": "Projects",
+    "card_projects_text": "TripList — an Android app for exploring countries, built with Kotlin and Jetpack Compose.",
+    "card_about_title": "About",
+    "card_about_text": "Achievements, interests and future plans.",
+    "card_link": "Learn more"
+  },
+  "education": {
+    "heading": "Education",
+    "university_name": "Kazakh-British Technical University (KBTU)",
+    "school": "School of Information Technology and Engineering",
+    "major": "Major: Information Systems",
+    "year": "3rd year, studying since 2024",
+    "subjects_heading": "Subjects",
+    "subject_algorithms_title": "Algorithms and Data Structures",
+    "subject_algorithms_text": "Covers algorithm design, complexity analysis, and core data structures such as lists, trees, and graphs.",
+    "subject_statistics_title": "Statistics",
+    "subject_statistics_text": "Covers probability theory and statistical methods for analyzing and interpreting data.",
+    "subject_webdev_title": "Web Development",
+    "subject_webdev_text": "Covers building websites and web applications using HTML, CSS, JavaScript, and related tools.",
+    "subject_infrastructure_title": "IT Infrastructure and Computer Networks",
+    "subject_infrastructure_text": "Covers computer networks, protocols, and the infrastructure that connects and supports IT systems.",
+    "subject_calculus_title": "Calculus",
+    "subject_calculus_text": "Covers differential and integral calculus and their applications in mathematical problem-solving."
+  },
+  "projects": {
+    "heading": "Projects",
+    "triplist_title": "TripList",
+    "triplist_description": "TripList is an Android app that loads a list of countries from public APIs (Wikipedia API and Countries API), shows each country with a picture and details, lets the user save favorites in a local Room database, and stores the favorite-icon color in DataStore.",
+    "tags_heading": "Technologies",
+    "tag_kotlin": "Kotlin",
+    "tag_compose": "Jetpack Compose",
+    "tag_room": "Room",
+    "tag_datastore": "DataStore",
+    "tag_networking": "Retrofit-style networking",
+    "tag_wikipedia": "Wikipedia API",
+    "tag_countries": "Countries API",
+    "btn_repository": "View repository",
+    "attribution_note": "Country images come from Wikipedia and Wikimedia Commons and belong to their respective authors.",
+    "gallery_heading": "Screenshots"
+  },
+  "about": {
+    "heading": "About",
+    "achievements_heading": "Achievements",
+    "achievements_text": "EPAM Tech Orda: 6-month Android development course, completed with a final project (TripList).",
+    "interests_heading": "Interests",
+    "interests_text": "Traveling and watching movies.",
+    "future_heading": "Future plans",
+    "future_text": "Finish university, get an internship, work as a Junior Android developer, and study or work abroad."
+  },
+  "contact": {
+    "heading": "Contact",
+    "email_label": "Email",
+    "telegram_label": "Telegram",
+    "privacy_heading": "Privacy",
+    "privacy_text": "This website does not collect personal data, use cookies or analytics. Only your language choice is stored in your browser."
+  }
+}
