@@ -84,8 +84,14 @@
     "tag_wikipedia": "Wikipedia API",
     "tag_countries": "Countries API",
     "btn_repository": "Открыть репозиторий",
-    "attribution_note": "Изображения стран взяты из Wikipedia и Wikimedia Commons и принадлежат их авторам.",
-    "gallery_heading": "Скриншоты"
+    "gallery_heading": "Скриншоты",
+    "screenshot_trips_alt": "Экран TripList со списком стран, рядом с каждой значок сердца, чтобы отметить её как избранную.",
+    "screenshot_trips_caption": "Просмотр стран и отметка избранных",
+    "screenshot_wishlist_alt": "Экран TripList с сохранённым списком избранных стран и кнопкой удаления рядом с каждой.",
+    "screenshot_wishlist_caption": "Сохранённые избранные с кнопками удаления",
+    "screenshot_settings_alt": "Экран настроек TripList для выбора цвета значка избранного сердца.",
+    "screenshot_settings_caption": "Выбор цвета значка избранного",
+    "attribution_note": "Изображения стран взяты из Wikipedia и Wikimedia Commons и принадлежат их авторам."
   },
   "about": {
     "heading": "Обо мне",

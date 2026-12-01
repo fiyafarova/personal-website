@@ -632,16 +632,33 @@ section {
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
 }
 
-.gallery img {
+.gallery-item {
+  margin: 0;
+  text-align: center;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-soft);
-  width: 100%;
-  aspect-ratio: 9 / 16;
-  object-fit: cover;
+}
+
+.gallery-item figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 768px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
 }
 
 .contact-list {

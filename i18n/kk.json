@@ -84,8 +84,14 @@
     "tag_wikipedia": "Wikipedia API",
     "tag_countries": "Countries API",
     "btn_repository": "Репозиторийді ашу",
-    "attribution_note": "Елдердің суреттері Wikipedia және Wikimedia Commons көздерінен алынған және өз авторларына тиесілі.",
-    "gallery_heading": "Скриншоттар"
+    "gallery_heading": "Скриншоттар",
+    "screenshot_trips_alt": "TripList экраны, онда елдер тізімі көрсетілген, әр елдің жанында оны таңдаулыға қосу үшін жүрек белгішесі бар.",
+    "screenshot_trips_caption": "Елдерді қарау және таңдаулыларды белгілеу",
+    "screenshot_wishlist_alt": "TripList экраны, онда сақталған таңдаулы елдер тізімі және әр елдің жанында жою түймесі көрсетілген.",
+    "screenshot_wishlist_caption": "Жою түймелері бар сақталған таңдаулылар",
+    "screenshot_settings_alt": "TripList баптаулар экраны, онда таңдаулы жүрек белгішесінің түсін таңдауға болады.",
+    "screenshot_settings_caption": "Таңдаулы белгішесінің түсін таңдау",
+    "attribution_note": "Елдердің суреттері Wikipedia және Wikimedia Commons көздерінен алынған және өз авторларына тиесілі."
   },
   "about": {
     "heading": "Мен туралы",

@@ -84,8 +84,14 @@
     "tag_wikipedia": "Wikipedia API",
     "tag_countries": "Countries API",
     "btn_repository": "Ver repositorio",
-    "attribution_note": "Las imágenes de los países provienen de Wikipedia y Wikimedia Commons y pertenecen a sus respectivos autores.",
-    "gallery_heading": "Capturas de pantalla"
+    "gallery_heading": "Capturas de pantalla",
+    "screenshot_trips_alt": "Pantalla de TripList con una lista de países, cada uno con un icono de corazón para marcarlo como favorito.",
+    "screenshot_trips_caption": "Explorando países y marcando favoritos",
+    "screenshot_wishlist_alt": "Pantalla de TripList con la lista guardada de países favoritos, cada uno con un botón para eliminarlo.",
+    "screenshot_wishlist_caption": "Favoritos guardados con botones de eliminar",
+    "screenshot_settings_alt": "Pantalla de ajustes de TripList para elegir el color del icono de corazón favorito.",
+    "screenshot_settings_caption": "Elección del color del icono de favorito",
+    "attribution_note": "Las imágenes de los países provienen de Wikipedia y Wikimedia Commons y pertenecen a sus respectivos autores."
   },
   "about": {
     "heading": "Sobre mí",
