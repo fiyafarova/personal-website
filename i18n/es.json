@@ -13,7 +13,9 @@
     "about_title": "Sofiya Safarova | Sobre mí",
     "about_description": "Logros, intereses y planes de futuro de Sofiya Safarova.",
     "contact_title": "Sofiya Safarova | Contacto",
-    "contact_description": "Datos de contacto de Sofiya Safarova: correo electrónico y Telegram, además de la política de privacidad de este sitio."
+    "contact_description": "Datos de contacto de Sofiya Safarova: correo electrónico y Telegram, además de la política de privacidad de este sitio.",
+    "not_found_title": "Sofiya Safarova | Página no encontrada",
+    "not_found_description": "La página que buscas no existe en este sitio."
   },
   "nav": {
     "home": "Inicio",
@@ -100,5 +102,10 @@
     "telegram_label": "Telegram",
     "privacy_heading": "Privacidad",
     "privacy_text": "Este sitio web no recopila datos personales ni usa cookies ni análisis. En tu navegador solo se guarda el idioma elegido."
+  },
+  "not_found": {
+    "heading": "Página no encontrada",
+    "message": "Lo sentimos, la página que buscas no existe o pudo haber sido movida.",
+    "back_home": "Volver al inicio"
   }
 }

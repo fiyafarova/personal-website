@@ -534,6 +534,23 @@ section {
   color: var(--color-pink-dark);
 }
 
+/* ---- 404 page ------------------------------------------------------------- */
+
+.not-found-panel {
+  max-width: 32rem;
+  margin: 2rem auto 0;
+  text-align: center;
+}
+
+.not-found-panel .card-icon {
+  display: block;
+  margin: 0 auto 1rem;
+}
+
+.not-found-panel .btn {
+  margin-top: 1rem;
+}
+
 .card h3 {
   margin: 0;
   font-size: 1.25rem;
