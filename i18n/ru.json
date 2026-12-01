@@ -78,7 +78,7 @@
     "tag_compose": "Jetpack Compose",
     "tag_room": "Room",
     "tag_datastore": "DataStore",
-    "tag_networking": "Сетевое взаимодействие в стиле Retrofit",
+    "tag_networking": "Ktor",
     "tag_wikipedia": "Wikipedia API",
     "tag_countries": "Countries API",
     "btn_repository": "Открыть репозиторий",
