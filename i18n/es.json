@@ -4,15 +4,15 @@
     "skip_link": "Skip to main content"
   },
   "meta": {
-    "home_title": "Sofiya Safarova — Home",
+    "home_title": "Sofiya Safarova | Home",
     "home_description": "Personal website of Sofiya Safarova, an Information Systems student at KBTU and aspiring Android developer.",
-    "education_title": "Sofiya Safarova — Education",
+    "education_title": "Sofiya Safarova | Education",
     "education_description": "Education background of Sofiya Safarova at Kazakh-British Technical University (KBTU), Information Systems major.",
-    "projects_title": "Sofiya Safarova — Projects",
+    "projects_title": "Sofiya Safarova | Projects",
     "projects_description": "TripList, an Android app by Sofiya Safarova for exploring countries and saving favorites.",
-    "about_title": "Sofiya Safarova — About",
+    "about_title": "Sofiya Safarova | About",
     "about_description": "Achievements, interests and future plans of Sofiya Safarova.",
-    "contact_title": "Sofiya Safarova — Contact",
+    "contact_title": "Sofiya Safarova | Contact",
     "contact_description": "Contact details for Sofiya Safarova: email and Telegram, plus the privacy statement for this website."
   },
   "nav": {
@@ -43,7 +43,7 @@
     "card_education_title": "Education",
     "card_education_text": "Information Systems student at Kazakh-British Technical University (KBTU).",
     "card_projects_title": "Projects",
-    "card_projects_text": "TripList — an Android app for exploring countries, built with Kotlin and Jetpack Compose.",
+    "card_projects_text": "TripList, an Android app for exploring countries, built with Kotlin and Jetpack Compose.",
     "card_about_title": "About",
     "card_about_text": "Achievements, interests and future plans.",
     "card_link": "Learn more"
