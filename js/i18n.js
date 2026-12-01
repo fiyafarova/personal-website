@@ -104,22 +104,38 @@
       lang = DEFAULT_LANG;
     }
 
-    return loadDictionary(DEFAULT_LANG).then(function (fallbackDict) {
-      return loadDictionary(lang)
-        .catch(function () {
-          return fallbackDict;
-        })
-        .then(function (dict) {
-          document.documentElement.lang = lang;
-          applyTranslations(dict, fallbackDict);
-          storeLang(lang);
+    return loadDictionary(DEFAULT_LANG)
+      .then(function (fallbackDict) {
+        return loadDictionary(lang)
+          .then(function (dict) {
+            return { dict: dict, effectiveLang: lang };
+          })
+          .catch(function () {
+            // The requested language file failed to load (missing file,
+            // server hiccup). Fall back to English rather than showing
+            // empty text or raw i18n keys, and be honest about it: the
+            // <html lang> and the language selector must reflect what is
+            // actually being shown, not what was requested.
+            return { dict: fallbackDict, effectiveLang: DEFAULT_LANG };
+          })
+          .then(function (result) {
+            document.documentElement.lang = result.effectiveLang;
+            applyTranslations(result.dict, fallbackDict);
+            storeLang(lang);
 
-          var select = document.getElementById("langSelect");
-          if (select) {
-            select.value = lang;
-          }
-        });
-    });
+            var select = document.getElementById("langSelect");
+            if (select) {
+              select.value = result.effectiveLang;
+            }
+          });
+      })
+      .catch(function () {
+        // Even the English fallback dictionary failed to load. There is
+        // nothing left to translate with, so leave the page's built-in
+        // English fallback text (already in the HTML) as-is, and make
+        // sure <html lang> matches what is actually on screen.
+        document.documentElement.lang = DEFAULT_LANG;
+      });
   }
 
   function initLangSelector() {
