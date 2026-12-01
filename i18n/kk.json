@@ -46,7 +46,10 @@
     "card_projects_text": "TripList, an Android app for exploring countries, built with Kotlin and Jetpack Compose.",
     "card_about_title": "About",
     "card_about_text": "Achievements, interests and future plans.",
-    "card_link": "Learn more"
+    "card_link": "Learn more",
+    "card_link_education": "about Education",
+    "card_link_projects": "about Projects",
+    "card_link_about": "about me"
   },
   "education": {
     "heading": "Education",
