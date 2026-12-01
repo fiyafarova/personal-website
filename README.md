@@ -27,6 +27,7 @@ i18n/es.json         Spanish text (currently a copy of en.json, pending translat
 assets/photo.jpg      Placeholder portrait photo used on the home page
 assets/screenshots/    Reserved for TripList app screenshots
 assets/icons/          Reserved for any future icon files (icons are currently inline SVG)
+assets/fonts/          Self-hosted Nunito woff2 subsets and the OFL license text
 ```
 
 ## How it works
@@ -67,8 +68,12 @@ host such as InfinityFree over HTTPS.
 ## Licenses
 
 - **Font:** [Nunito](https://fonts.google.com/specimen/Nunito) by Vernon
-  Adams et al., loaded from Google Fonts, licensed under the
-  [SIL Open Font License 1.1](https://scripts.sil.org/OFL).
+  Adams et al., self-hosted as woff2 files in `assets/fonts/` (latin,
+  latin-ext, cyrillic and cyrillic-ext subsets, so Russian and Kazakh
+  letters such as ә ғ қ ң ө ұ ү һ і render in Nunito too), licensed
+  under the [SIL Open Font License 1.1](https://scripts.sil.org/OFL);
+  the full license text is included at `assets/fonts/OFL.txt`. No
+  request is made to fonts.googleapis.com or fonts.gstatic.com.
 - **Icons:** all icons are custom, hand-written inline SVG created for this
   project — no external icon library or license required.
 - **Photo:** `assets/photo.jpg` is a placeholder illustration created for
