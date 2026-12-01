@@ -342,12 +342,14 @@ section {
   box-shadow: var(--shadow-soft-hover);
 }
 
-.btn-primary {
+.btn-primary,
+.btn-primary:visited {
   background: var(--color-lavender-dark);
   color: #fff;
 }
 
-.btn-secondary {
+.btn-secondary,
+.btn-secondary:visited {
   background: var(--color-pink);
   color: var(--color-text);
 }
