@@ -1,19 +1,19 @@
 {
   "site": {
-    "name": "Sofiya Safarova",
+    "name": "София Сафарова",
     "skip_link": "Негізгі мазмұнға өту"
   },
   "meta": {
-    "home_title": "Sofiya Safarova | Басты бет",
-    "home_description": "Sofiya Safarova атты, KBTU-да «Ақпараттық жүйелер» мамандығы бойынша білім алып жатқан және Android әзірлеушісі болуды мақсат тұтқан студенттің жеке сайты.",
-    "education_title": "Sofiya Safarova | Білім",
-    "education_description": "Sofiya Safarova-ның Қазақ-Британ техникалық университетінде (KBTU) «Ақпараттық жүйелер» мамандығы бойынша білімі.",
-    "projects_title": "Sofiya Safarova | Жобалар",
-    "projects_description": "TripList, Sofiya Safarova жасаған, елдерді зерттеуге және таңдаулыларды сақтауға арналған Android қолданбасы.",
-    "about_title": "Sofiya Safarova | Мен туралы",
-    "about_description": "Sofiya Safarova-ның жетістіктері, қызығушылықтары және болашаққа жоспарлары.",
-    "contact_title": "Sofiya Safarova | Байланыс",
-    "contact_description": "Sofiya Safarova-мен байланыс: электрондық пошта және Telegram, сондай-ақ осы сайттың құпиялылық саясаты."
+    "home_title": "София Сафарова | Басты бет",
+    "home_description": "София Сафарова атты, KBTU-да «Ақпараттық жүйелер» мамандығы бойынша білім алып жатқан және Android әзірлеушісі болуды мақсат тұтқан студенттің жеке сайты.",
+    "education_title": "София Сафарова | Білім",
+    "education_description": "София Сафарованың Қазақстан-Британ техникалық университетінде (KBTU) «Ақпараттық жүйелер» мамандығы бойынша білімі.",
+    "projects_title": "София Сафарова | Жобалар",
+    "projects_description": "TripList, София Сафарова жасаған, елдерді зерттеуге және таңдаулыларды сақтауға арналған Android қолданбасы.",
+    "about_title": "София Сафарова | Мен туралы",
+    "about_description": "София Сафарованың жетістіктері, қызығушылықтары және болашаққа жоспарлары.",
+    "contact_title": "София Сафарова | Байланыс",
+    "contact_description": "София Сафаровамен байланыс: электрондық пошта және Telegram, сондай-ақ осы сайттың құпиялылық саясаты."
   },
   "nav": {
     "home": "Басты бет",
@@ -34,14 +34,14 @@
     "telegram": "Telegram"
   },
   "home": {
-    "greeting": "Сәлем, менің атым Sofiya Safarova",
+    "greeting": "Сәлем, менің атым София Сафарова",
     "role": "KBTU-да «Ақпараттық жүйелер» мамандығы бойынша оқитын студент және болашақ Android әзірлеушісі",
     "intro": "Мен Алматыдан, Қазақстаннан. Android қолданбаларын әзірлеу курсын аяқтадым және алғашқы нақты қолданбамды жасадым. Junior Android developer ретінде дамуға мүмкіндік іздеп жүрмін.",
-    "photo_alt": "Sofiya Safarova-ның портреті",
+    "photo_alt": "София Сафарованың портреті",
     "btn_projects": "Жобаларды көру",
     "btn_contact": "Маған хабарласу",
     "card_education_title": "Білім",
-    "card_education_text": "Қазақ-Британ техникалық университетінде (KBTU) «Ақпараттық жүйелер» мамандығы бойынша оқитын студент.",
+    "card_education_text": "Қазақстан-Британ техникалық университетінде (KBTU) «Ақпараттық жүйелер» мамандығы бойынша оқитын студент.",
     "card_projects_title": "Жобалар",
     "card_projects_text": "TripList, Kotlin және Jetpack Compose негізінде жасалған, елдерді зерттеуге арналған Android қолданбасы.",
     "card_about_title": "Мен туралы",
@@ -53,7 +53,7 @@
   },
   "education": {
     "heading": "Білім",
-    "university_name": "Қазақ-Британ техникалық университеті (KBTU)",
+    "university_name": "Қазақстан-Британ техникалық университеті (KBTU)",
     "school": "Ақпараттық технологиялар және инженерия мектебі",
     "major": "Мамандық: Ақпараттық жүйелер",
     "year": "3-курс, 2024 жылдан бері оқиды",
@@ -88,7 +88,7 @@
   "about": {
     "heading": "Мен туралы",
     "achievements_heading": "Жетістіктер",
-    "achievements_text": "EPAM Tech Orda: Android әзірлеу бойынша алты айлық курс, қорытынды жоба (TripList) арқылы аяқталды.",
+    "achievements_text": "EPAM Tech Orda: Android әзірлеу бойынша алты айлық курс, қорытынды жобамен (TripList) аяқталды.",
     "interests_heading": "Қызығушылықтар",
     "interests_text": "Саяхаттау және кино көру.",
     "future_heading": "Болашаққа жоспарлар",

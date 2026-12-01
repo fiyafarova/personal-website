@@ -1,19 +1,19 @@
 {
   "site": {
-    "name": "Sofiya Safarova",
+    "name": "София Сафарова",
     "skip_link": "Перейти к основному содержимому"
   },
   "meta": {
-    "home_title": "Sofiya Safarova | Главная",
-    "home_description": "Личный сайт Sofiya Safarova, студентки специальности «Информационные системы» в KBTU и начинающего Android-разработчика.",
-    "education_title": "Sofiya Safarova | Образование",
-    "education_description": "Образование Sofiya Safarova в Казахстанско-Британском техническом университете (KBTU), специальность «Информационные системы».",
-    "projects_title": "Sofiya Safarova | Проекты",
-    "projects_description": "Приложение TripList от Sofiya Safarova для Android, позволяющее изучать страны и сохранять избранное.",
-    "about_title": "Sofiya Safarova | Обо мне",
-    "about_description": "Достижения, интересы и планы на будущее Sofiya Safarova.",
-    "contact_title": "Sofiya Safarova | Контакты",
-    "contact_description": "Контакты Sofiya Safarova: электронная почта и Telegram, а также политика конфиденциальности этого сайта."
+    "home_title": "София Сафарова | Главная",
+    "home_description": "Личный сайт Софии Сафаровой, студентки специальности «Информационные системы» в KBTU и начинающего Android-разработчика.",
+    "education_title": "София Сафарова | Образование",
+    "education_description": "Образование Софии Сафаровой в Казахстанско-Британском техническом университете (KBTU), специальность «Информационные системы».",
+    "projects_title": "София Сафарова | Проекты",
+    "projects_description": "Приложение TripList от Софии Сафаровой для Android, позволяющее изучать страны и сохранять избранное.",
+    "about_title": "София Сафарова | Обо мне",
+    "about_description": "Достижения, интересы и планы на будущее Софии Сафаровой.",
+    "contact_title": "София Сафарова | Контакты",
+    "contact_description": "Контакты Софии Сафаровой: электронная почта и Telegram, а также политика конфиденциальности этого сайта."
   },
   "nav": {
     "home": "Главная",
@@ -34,10 +34,10 @@
     "telegram": "Telegram"
   },
   "home": {
-    "greeting": "Привет, я Sofiya Safarova",
+    "greeting": "Привет, я София Сафарова",
     "role": "Студентка специальности «Информационные системы» в KBTU и начинающий Android-разработчик",
     "intro": "Я из Алматы, Казахстан. Я прошла курс по разработке под Android и создала своё первое настоящее приложение. Ищу возможность развиваться в роли Junior Android developer.",
-    "photo_alt": "Портрет Sofiya Safarova",
+    "photo_alt": "Портрет Софии Сафаровой",
     "btn_projects": "Смотреть проекты",
     "btn_contact": "Связаться со мной",
     "card_education_title": "Образование",
