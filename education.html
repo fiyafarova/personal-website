@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.education_title">Sofiya Safarova — Education</title>
+  <meta name="description" content="Education background of Sofiya Safarova at Kazakh-British Technical University (KBTU), Information Systems major." data-i18n-content="meta.education_description">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="site.skip_link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" data-i18n="site.name">Sofiya Safarova</a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <span class="sr-only" data-i18n="nav.menu_toggle">Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education" aria-current="page">Education</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="lang-switch">
+          <label class="sr-only" for="langSelect" data-i18n="nav.lang_label">Language</label>
+          <select id="langSelect" aria-label="Language">
+            <option value="en" data-i18n="nav.lang_en">English</option>
+            <option value="ru" data-i18n="nav.lang_ru">Русский</option>
+            <option value="kk" data-i18n="nav.lang_kk">Қазақша</option>
+            <option value="es" data-i18n="nav.lang_es">Español</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section>
+      <div class="container">
+        <h1 class="page-heading fade-in" data-i18n="education.heading">Education</h1>
+
+        <div class="panel fade-in">
+          <h2 data-i18n="education.university_name">Kazakh-British Technical University (KBTU)</h2>
+          <p data-i18n="education.school">School of Information Technology and Engineering</p>
+          <p data-i18n="education.major">Major: Information Systems</p>
+          <p data-i18n="education.year">3rd year, studying since 2024</p>
+        </div>
+
+        <h2 class="fade-in" data-i18n="education.subjects_heading">Subjects</h2>
+        <ul class="subject-list fade-in">
+          <li class="subject-item">
+            <h3 data-i18n="education.subject_algorithms_title">Algorithms and Data Structures</h3>
+            <p data-i18n="education.subject_algorithms_text">Covers algorithm design, complexity analysis, and core data structures such as lists, trees, and graphs.</p>
+          </li>
+          <li class="subject-item">
+            <h3 data-i18n="education.subject_statistics_title">Statistics</h3>
+            <p data-i18n="education.subject_statistics_text">Covers probability theory and statistical methods for analyzing and interpreting data.</p>
+          </li>
+          <li class="subject-item">
+            <h3 data-i18n="education.subject_webdev_title">Web Development</h3>
+            <p data-i18n="education.subject_webdev_text">Covers building websites and web applications using HTML, CSS, JavaScript, and related tools.</p>
+          </li>
+          <li class="subject-item">
+            <h3 data-i18n="education.subject_infrastructure_title">IT Infrastructure and Computer Networks</h3>
+            <p data-i18n="education.subject_infrastructure_text">Covers computer networks, protocols, and the infrastructure that connects and supports IT systems.</p>
+          </li>
+          <li class="subject-item">
+            <h3 data-i18n="education.subject_calculus_title">Calculus</h3>
+            <p data-i18n="education.subject_calculus_text">Covers differential and integral calculus and their applications in mathematical problem-solving.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="contact.html#privacy" data-i18n="footer.privacy">Privacy</a></li>
+          <li><a href="mailto:sooofiy@mail.ru" data-i18n="footer.email">Email</a></li>
+          <li><a href="https://t.me/ssssofv" target="_blank" rel="noopener" data-i18n="footer.telegram">Telegram</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

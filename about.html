@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.about_title">Sofiya Safarova — About</title>
+  <meta name="description" content="Achievements, interests and future plans of Sofiya Safarova." data-i18n-content="meta.about_description">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="site.skip_link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" data-i18n="site.name">Sofiya Safarova</a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <span class="sr-only" data-i18n="nav.menu_toggle">Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="about.html" data-i18n="nav.about" aria-current="page">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="lang-switch">
+          <label class="sr-only" for="langSelect" data-i18n="nav.lang_label">Language</label>
+          <select id="langSelect" aria-label="Language">
+            <option value="en" data-i18n="nav.lang_en">English</option>
+            <option value="ru" data-i18n="nav.lang_ru">Русский</option>
+            <option value="kk" data-i18n="nav.lang_kk">Қазақша</option>
+            <option value="es" data-i18n="nav.lang_es">Español</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section>
+      <div class="container">
+        <h1 class="page-heading fade-in" data-i18n="about.heading">About</h1>
+
+        <div class="panel fade-in">
+          <h2 data-i18n="about.achievements_heading">Achievements</h2>
+          <p data-i18n="about.achievements_text">EPAM Tech Orda: 6-month Android development course, completed with a final project (TripList).</p>
+        </div>
+
+        <div class="panel fade-in">
+          <h2 data-i18n="about.interests_heading">Interests</h2>
+          <p data-i18n="about.interests_text">Traveling and watching movies.</p>
+        </div>
+
+        <div class="panel fade-in">
+          <h2 data-i18n="about.future_heading">Future plans</h2>
+          <p data-i18n="about.future_text">Finish university, get an internship, work as a Junior Android developer, and study or work abroad.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="contact.html#privacy" data-i18n="footer.privacy">Privacy</a></li>
+          <li><a href="mailto:sooofiy@mail.ru" data-i18n="footer.email">Email</a></li>
+          <li><a href="https://t.me/ssssofv" target="_blank" rel="noopener" data-i18n="footer.telegram">Telegram</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
