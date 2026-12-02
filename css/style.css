@@ -534,6 +534,22 @@ section {
   color: var(--color-pink-dark);
 }
 
+.card h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.card-cta {
+  margin-top: auto;
+  font-weight: 700;
+  color: var(--color-link);
+}
+
 /* ---- 404 page ------------------------------------------------------------- */
 
 .not-found-panel {
@@ -549,22 +565,6 @@ section {
 
 .not-found-panel .btn {
   margin-top: 1rem;
-}
-
-.card h2 {
-  margin: 0;
-  font-size: 1.25rem;
-}
-
-.card p {
-  margin: 0;
-  color: var(--color-text-muted);
-}
-
-.card-cta {
-  margin-top: auto;
-  font-weight: 700;
-  color: var(--color-link);
 }
 
 /* ---- Generic content blocks ----------------------------------------------------- */
