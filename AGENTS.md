@@ -32,7 +32,7 @@ Course work: Software Engineering, TSIS #01 (vibe-coded personal website). Deadl
 - No secrets or tokens in the repository.
 
 ## Acceptance criteria (summary)
-- FR-01 to FR-10 and NFR-01 to NFR-07 from the Checkpoint 1 document.
+- FR-01 to FR-10 and NFR-01 to NFR-07 from docs/01-requirements.md.
 - Layout works from 360 px to 1920 px without horizontal scrolling.
 - Language can be switched on every page and persists across pages.
 - Contrast of at least 4.5:1, full keyboard navigation.
