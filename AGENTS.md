@@ -26,7 +26,7 @@ Course work: Software Engineering, TSIS #01 (vibe-coded personal website). Deadl
 - Small, meaningful git commits. No unused code, no placeholder text (lorem ipsum), no invented facts.
 
 ## Privacy rules
-- Never publish: phone number, home address, grades, documents, school (grades 1-11) details, ID numbers.
+- Never publish: phone number, home address, grades, marks, documents, ID numbers, or school years. Only the previous school name (Gymnasium No. 73, Almaty) is public.
 - Public contacts only: sooofiy@mail.ru and Telegram @ssssofv.
 - No cookies, no analytics, no tracking. localStorage stores only the language code.
 - No secrets or tokens in the repository.

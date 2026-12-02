@@ -115,5 +115,6 @@ host such as InfinityFree over HTTPS.
 
 This website does not collect personal data, use cookies, or use analytics.
 The only thing stored in the browser is the chosen language code, saved in
-`localStorage`. No phone number, home address, grades, documents, grade-1-11
-school details, or ID numbers are published anywhere on the site.
+`localStorage`. No phone number, home address, grades, marks, documents, school years or
+ID numbers are published anywhere on the site. Only the name of the previous
+school (Gymnasium No. 73, Almaty) is shown on the Education page.
